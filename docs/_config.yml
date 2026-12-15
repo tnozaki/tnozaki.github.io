@@ -14,11 +14,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 timezone: Asia/Tokyo
-title: What's so funny 'bout 2+2=4 ?
+title: There's A 2*26 Incident Goin' On, The White Terror Will Not Be Televised
 email: tnozaki@outlook.com
 description: >-
-  'Tis Pity Prime Minister's a Whore.
-  Once the deer is dead, the rabies is over.
+  'Tis Pity Prime Minister's a Whore.  
+  Once the deer is dead, the rabies is gover.
+  What's so funny 'bout 2+2=4.
 domain: tnozaki.guthub.io
 baseurl: ""
 url: https://tnozaki.github.io
